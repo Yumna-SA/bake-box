@@ -234,3 +234,24 @@ h2 {
   color: #f0b53f;
   margin: 4px 0;
 }
+
+.cart {
+  background: #fff;
+  border: 1px solid #eadfd5;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 24px 0;
+  max-width: 420px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.cart-total {
+  border-top: 2px solid #eadfd5;
+  margin-top: 6px;
+  font-weight: bold;
+}
