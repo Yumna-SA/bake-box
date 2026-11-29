@@ -216,3 +216,21 @@ h2 {
   background: #bbb;
   cursor: not-allowed;
 }
+
+.review-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.review {
+  background: #fff;
+  border: 1px solid #eadfd5;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.stars {
+  color: #f0b53f;
+  margin: 4px 0;
+}
