@@ -182,3 +182,37 @@ h2 {
   margin: 0;
   color: #d8cdd0;
 }
+
+.sold-out {
+  display: inline-block;
+  background: #d9d9d9;
+  color: #333;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.low-stock {
+  display: inline-block;
+  background: #ffe58a;
+  color: #5a4300;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.card button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #7b1f22;
+  color: #fff;
+  cursor: pointer;
+}
+
+.card button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}

@@ -1,12 +1,15 @@
-import Badge from './Badge';
-
-function ProductCard({ name, price, description, badge }) {
+function ProductCard({ name, price, inStock, left }) {
   return (
     <div className="card">
-      <Badge text={badge} />
+      {!inStock && <span className="sold-out">Sold out</span>}
       <h3>{name}</h3>
-      <p className="card-desc">{description}</p>
       <p className="price">Rs {price}</p>
+      {inStock && left < 5 && <p className="low-stock">Only {left} left!</p>}
+      {inStock ? (
+        <button>Add to box</button>
+      ) : (
+        <button disabled>Unavailable</button>
+      )}
     </div>
   );
 }
