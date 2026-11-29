@@ -3,6 +3,7 @@ import ProductSection from './components/products/ProductSection';
 import ReviewSection from './components/reviews/ReviewSection';
 import CartSummary from './components/order/CartSummary';
 import Footer from './components/layout/Footer';
+import Broken from './Broken';
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <ProductSection />
       <ReviewSection />
       <CartSummary />
+      <Broken />
       <Footer />
     </div>
   );
